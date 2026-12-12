@@ -1,3 +1,5 @@
+> Imported copy of [termux/termux-app](https://github.com/termux/termux-app) by termux, kept for reference.
+
 # Termux application
 
 [![Build status](https://github.com/termux/termux-app/workflows/Build/badge.svg)](https://github.com/termux/termux-app/actions)
