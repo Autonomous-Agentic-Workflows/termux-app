@@ -1,5 +1,9 @@
 > Imported copy of [termux/termux-app](https://github.com/termux/termux-app) by termux, kept for reference.
 
+> Fork maintained by Conor Gomes / 208 Fence and Gate LLC.
+
+License: GPLv3 only, with per-file exceptions, see LICENSE.md.
+
 # Termux application
 
 [![Build status](https://github.com/termux/termux-app/workflows/Build/badge.svg)](https://github.com/termux/termux-app/actions)
